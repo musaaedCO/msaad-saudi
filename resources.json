@@ -1,0 +1,37 @@
+{
+  "topic": "مساعد السعودية",
+  "slug": "msaad-saudi",
+  "topics": [
+    "home-maintenance",
+    "arabic",
+    "github-pages",
+    "hvac",
+    "saudi-arabia",
+    "plumbing",
+    "dubai",
+    "pest-control",
+    "rtl",
+    "ac-maintenance",
+    "insulation",
+    "home-services",
+    "water-calculator",
+    "chimney-cleaning",
+    "static-site"
+  ],
+  "sections": [
+    "مساعد السعودية",
+    "نطاق الخدمات الفنية والتشغيلية في المباني السعودية",
+    "خطوات الفحص الميداني وتنفيذ الإصلاح الفني",
+    "تحديات المناخ في السعودية والأخطاء الشائعة في الصيانة",
+    "العوامل المحددة لتكلفة الصيانة والتشغيل في المملكة",
+    "الأسئلة الشائعة حول خدمات مساعد السعودية",
+    "ما الخدمات الأساسية التي يغطيها مساعد السعودية للمنازل والمنشآت؟",
+    "كيف تؤثر الحرارة والغبار في السعودية على جدول الصيانة الدورية؟"
+  ],
+  "referenceUrl": "https://musaaed.com/sa/",
+  "files": [
+    "README.md",
+    "CHECKLIST.md",
+    "resources.json"
+  ]
+}
